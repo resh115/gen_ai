@@ -1,0 +1,112 @@
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Card */
+.container {
+    width: 420px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Headings */
+.container h1 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* Upload section */
+.upload-section {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.upload-section label {
+    font-size: 14px;
+    color: #444;
+}
+
+/* Buttons – UNIQUE & IMPRESSIVE */
+button {
+    border: none;
+    border-radius: 30px;
+    padding: 12px 22px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Upload Button */
+.upload-btn {
+    margin-top: 10px;
+    width: 100%;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: white;
+}
+
+.upload-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(67,206,162,0.4);
+}
+
+/* Ask Button */
+.ask-btn {
+    margin-top: 20px;
+    width: 100%;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    font-weight: bold;
+}
+
+.ask-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(221,36,118,0.4);
+}
+
+/* Loading */
+.loading {
+    margin-top: 15px;
+    color: #555;
+    font-style: italic;
+}
+
+/* Answer Box */
+#answerBox {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f5f7ff;
+    border-left: 4px solid #667eea;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Utility */
+.hidden {
+    display: none;
+}

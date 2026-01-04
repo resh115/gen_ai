@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Live AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Live Document AI Assistant</h1>
+    <p class="subtitle">Ask questions from uploaded documents using AI</p>
+
+    <input 
+        type="text" 
+        id="questionInput" 
+        placeholder="Type your question here..."
+    >
+
+    <div class="upload-section">
+        <label>Upload Document</label>
+        <input type="file" id="fileInput">
+        <button class="upload-btn" onclick="uploadFile()">Upload File</button>
+    </div>
+
+    <button class="ask-btn" onclick="askQuestion()">Ask AI</button>
+
+    <p id="loading" class="hidden loading">Thinking...</p>
+
+    <div id="answerBox"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
